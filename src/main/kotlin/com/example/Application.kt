@@ -3,6 +3,15 @@ package com.example
 import io.micronaut.core.annotation.Introspected
 import io.micronaut.runtime.Micronaut.run
 
+//  Workaround:
+//
+//  interface P {
+//      val foo: String
+//  }
+//
+//  interface A : P
+//  interface B : P
+
 interface A {
     val foo: String
 }
